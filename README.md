@@ -1,7 +1,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,50:2196F3,100:1a1b27&height=200&section=header&text=Vijay%20Gupta&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Software%20Engineer%20%7C%20Distributed%20Systems%20%7C%20Open%20Source&descSize=16&descColor=8b949e&descAlignY=55" width="100%" />
 
 <div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&pause=1000&color=2196F3&center=true&vCenter=true&width=600&lines=Software+Engineer+%40+Nammayatri+(Juspay);5M%2B+Daily+Transactions+%7C+200K%2B+Rides%2FDay;Distributed+Systems+%7C+Multi-Cloud+%7C+Haskell;Three+C's%3A+Chai%2C+Code+and+Chill!" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&pause=1000&color=2196F3&center=true&vCenter=true&width=600&lines=SDE-II+%40+Slice+%7C+ex-Juspay+(NammaYatri);5M%2B+Daily+Transactions+%7C+200K%2B+Rides%2FDay;Distributed+Systems+%7C+Multi-Cloud+%7C+Haskell;Three+C's%3A+Chai%2C+Code+and+Chill!" alt="Typing SVG" />
 </div>
 
 <p align="center">
@@ -13,7 +13,7 @@
 
 ## 🚀 About Me
 
-**Software Engineer with 3+ years** designing scalable backend systems at production scale. Currently at **[Juspay](https://github.com/nammayatri/nammayatri)** building **NammaYatri** — India's largest open-source mobility platform serving **200K+ rides/day** and processing **5M+ daily transactions**. I own core backend systems where every millisecond of latency and every dollar of infra cost is a design decision.
+**Software Engineer with 4+ years** designing scalable backend systems at production scale. Currently **SDE-II at Slice**, building on-call & incident tooling, bill payments, caching and privacy infrastructure. Previously at **[Juspay](https://github.com/nammayatri/nammayatri)** building **NammaYatri** — India's largest open-source mobility platform serving **200K+ rides/day** and processing **5M+ daily transactions** — where I owned core backend systems and every millisecond of latency and every dollar of infra cost was a design decision.
 
 My work spans the full backend depth: Redis/Valkey KV infrastructure at 5K+ events/sec, multi-cloud routing with zero-downtime deployments, autonomous SRE agents, and CPU profiling in Haskell. I care about systems that are observable, cost-efficient, and stay up at **99.9% availability** when traffic spikes unexpectedly.
 
@@ -48,8 +48,8 @@ vijay@portfolio:~$ whoami
 
   VIJAY GUPTA
   ────────────────────────────────────────────────────────
-  role      : Software Development Engineer @ Juspay
-  product   : NammaYatri — 200K+ rides/day, 5M+ daily transactions
+  role      : Software Development Engineer II @ Slice
+  previous  : Juspay — NammaYatri (200K+ rides/day, 5M+ daily txns)
   location  : Bengaluru, India
 
   Drove $126K annual savings · 45% latency reduction · 99.9% uptime
@@ -67,7 +67,7 @@ vijay@portfolio:~$ whoami
 
 **💻 Languages**
 
-<a href="#"><img src="https://skillicons.dev/icons?i=haskell,java,python,ts,js,cpp&theme=dark" /></a>
+<a href="#"><img src="https://skillicons.dev/icons?i=haskell,java,go,python,ts,js,cpp&theme=dark" /></a>
 <br/>
 ![PureScript](https://img.shields.io/badge/-PureScript-1D222D?style=flat-square&logo=purescript&logoColor=white)
 ![SQL](https://img.shields.io/badge/-SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
@@ -77,7 +77,7 @@ vijay@portfolio:~$ whoami
 
 **⚙️ Backend & Databases**
 
-<a href="#"><img src="https://skillicons.dev/icons?i=nodejs,express,postgres,mongodb,redis,kafka&theme=dark" /></a>
+<a href="#"><img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,postgres,mongodb,redis,kafka&theme=dark" /></a>
 <br/>
 ![Valkey](https://img.shields.io/badge/-Valkey-DC382D?style=flat-square&logo=redis&logoColor=white)
 ![RabbitMQ](https://img.shields.io/badge/-RabbitMQ-FF6600?style=flat-square&logo=rabbitmq&logoColor=white)
@@ -90,7 +90,7 @@ vijay@portfolio:~$ whoami
 
 **☁️ Cloud & DevOps**
 
-<a href="#"><img src="https://skillicons.dev/icons?i=aws,docker,kubernetes,jenkins,githubactions&theme=dark" /></a>
+<a href="#"><img src="https://skillicons.dev/icons?i=aws,gcp,docker,kubernetes,jenkins,githubactions&theme=dark" /></a>
 <br/>
 ![Lambda](https://img.shields.io/badge/-Lambda-FF9900?style=flat-square&logo=awslambda&logoColor=white)
 ![Autoscaling](https://img.shields.io/badge/-Autoscaling-232F3E?style=flat-square&logo=amazonaws&logoColor=white)
@@ -103,6 +103,8 @@ vijay@portfolio:~$ whoami
 <a href="#"><img src="https://skillicons.dev/icons?i=grafana,prometheus,react,git,linux,vscode&theme=dark" /></a>
 <br/>
 ![VictoriaMetrics](https://img.shields.io/badge/-VictoriaMetrics-621773?style=flat-square&logo=victoriametrics&logoColor=white)
+![Elasticsearch](https://img.shields.io/badge/-Elasticsearch-005571?style=flat-square&logo=elasticsearch&logoColor=white)
+![AlertManager](https://img.shields.io/badge/-AlertManager-E6522C?style=flat-square&logo=prometheus&logoColor=white)
 ![Postman](https://img.shields.io/badge/-Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
 
 </td>
@@ -124,7 +126,20 @@ vijay@portfolio:~$ whoami
 
 ## 🏢 Experience
 
-### Juspay — NammaYatri `Software Development Engineer` `May 2023 – Present`
+### Slice `Software Development Engineer - II` `Sep 2026 – Present`
+
+<table>
+<tr><td>
+
+- Designed and built a centralized **On-Call Issue Management Platform** — track reported incidents, ownership, resolution status and investigation discussions for better **incident visibility & accountability**
+- Redesigned the **Bill Payment architecture** with reusable workflows and standardized category integrations — simpler onboarding of new bill categories
+- Led **Redis consolidation** across services, moving Redis to a **dedicated caching layer** and simplifying data ownership & cache management
+- Developed centralized **PII Redaction Middleware** that automatically identifies and masks sensitive customer data in application logs
+
+</td></tr>
+</table>
+
+### Juspay — NammaYatri `Software Development Engineer - II` `May 2023 – Sep 2026`
 
 <table>
 <tr><td>
@@ -132,7 +147,7 @@ vijay@portfolio:~$ whoami
 **🏗️ Architecture & Scale**
 - Designed end-to-end **multimodal transport** feature — real-time GPS tracking across **3 cities** with **10K+ DAU**
 - Architected Redis/Valkey KV infra to **5M+ daily txns** and **5K+ events/sec** via autoscaling & table-level sharding
-- Implemented **multi-cloud routing** with cloud-aware Redis/Kafka connections, enabling **zero-downtime cross-cloud deployments**
+- Architected **active-active multi-cloud infrastructure** across **AWS & GCP** with cloud-aware routing — **zero-downtime cross-cloud failover**
 - Designed and owned core backend systems for a platform serving **200K+ rides/day**
 
 **💰 Cost & Reliability**
@@ -201,8 +216,9 @@ vijay@portfolio:~$ whoami
 
 ## 💡 What I'm Up To
 
+- 🏦 At **Slice**: building on-call & incident management tooling, bill payments, and privacy controls (PII redaction)
 - 🔭 Building **autonomous SRE tooling** — agents that ingest alerts, investigate across 16 parallel tool executions, and deliver RCA reports ([Vishwakarma](https://github.com/vijaygupta18/Vishwakarma), [Argus](https://github.com/vijaygupta18/Argus))
-- 🚌 Shipped **multimodal transport** at NammaYatri — real-time GPS tracking across 3 cities
+- 🚌 Previously shipped **multimodal transport** at NammaYatri — real-time GPS tracking across 3 cities
 - 🌱 Exploring **AI agents for infrastructure** and **multi-cloud orchestration**
 - 👯 Looking to collaborate on **open source distributed systems & AI-ops projects**
 - 💬 Ask me about **System Design, Distributed Systems, SRE, Performance Optimization, and Cloud Architecture**
