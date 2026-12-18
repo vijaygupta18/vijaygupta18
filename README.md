@@ -191,6 +191,9 @@ vijay@portfolio:~$ whoami
 
 <div align="center">
 
+<a href="https://github.com/vijaygupta18/logleak">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=vijaygupta18&repo=logleak&theme=tokyonight" />
+</a>
 <a href="https://github.com/nammayatri/nammayatri">
   <img src="https://github-readme-stats.vercel.app/api/pin/?username=nammayatri&repo=nammayatri&theme=tokyonight" />
 </a>
@@ -216,6 +219,7 @@ vijay@portfolio:~$ whoami
 
 ## 💡 What I'm Up To
 
+- 🔐 Built **[logleak](https://github.com/vijaygupta18/logleak)**: finds Indian personal data (Aadhaar, PAN, cards, UPI, phones, names) in logs from files, Elasticsearch, S3, CloudWatch and Loki, shows which service leaks it, and generates redaction rules for OpenTelemetry, Vector, Logstash and Python, plus a Go `slog` redaction library
 - 🏦 At **Slice**: building on-call & incident management tooling, bill payments, and privacy controls (PII redaction)
 - 🔭 Building **autonomous SRE tooling** — agents that ingest alerts, investigate across 16 parallel tool executions, and deliver RCA reports ([Vishwakarma](https://github.com/vijaygupta18/Vishwakarma), [Argus](https://github.com/vijaygupta18/Argus))
 - 🚌 Previously shipped **multimodal transport** at NammaYatri — real-time GPS tracking across 3 cities
